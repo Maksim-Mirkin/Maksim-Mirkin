@@ -25,14 +25,18 @@
 
 **February 2025 – July 2025**
 
-- Developed Java backend functionality using the Spring ecosystem.
+- Developed a standalone payment microservice using Java, Spring Boot, and PostgreSQL, including REST APIs, automated testing, Docker containerization, and GitHub Actions CI.
 
 ## Current professional stack
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" title="Java" alt="Java" width="38" height="38" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" title="Spring" alt="Spring" width="38" height="38" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" title="Apache Kafka" alt="Apache Kafka" width="38" height="38" />&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/apachekafka/FFFFFF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/apachekafka/231F20" />
+    <img src="https://cdn.simpleicons.org/apachekafka/231F20" title="Apache Kafka" alt="Apache Kafka" width="38" height="38" />
+  </picture>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="38" height="38" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" title="MongoDB" alt="MongoDB" width="38" height="38" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" title="MySQL" alt="MySQL" width="38" height="38" />&nbsp;
@@ -53,8 +57,6 @@
 | **Testing & build tools** | JUnit, Mockito, Maven, Gradle |
 | **Version control** | Git, GitHub, GitLab, Bitbucket |
 
-> My Kubernetes and AWS experience is application-focused: developing, configuring, deploying, and troubleshooting services that run on these platforms. It does not include Kubernetes cluster administration, AWS infrastructure management, or enterprise CI/CD architecture.
-
 ## Previous hands-on experience
 
 The technologies below come from personal and educational projects and are separate from my current professional stack.
@@ -74,7 +76,7 @@ The technologies below come from personal and educational projects and are separ
 
 ## Selected public projects
 
-- **[E-Commerce Store](https://github.com/Maksim-Mirkin/ECommerceStore-backend)** — A Java 21 and Spring Boot REST API with Spring Security, Spring Data JPA, MySQL, Maven, JUnit, and Mockito. A separate **[React and TypeScript client](https://github.com/Maksim-Mirkin/ECommerceStore-Frontend)** uses Tailwind CSS and Material UI.
-- **[Rick And Morty](https://github.com/Maksim-Mirkin/RickAndMorty)** — An Android application built with Kotlin, Jetpack Compose, MVVM, Retrofit, Room, Hilt, and Kotlin Coroutines.
-- **[Shir VaPerah Web](https://github.com/Maksim-Mirkin/shirvaperah-web)** — A public Hebrew RTL website built with React, strict TypeScript, Vite, and Tailwind CSS.
-- **[MoveoHA](https://github.com/Maksim-Mirkin/MoveoHA)** — A Java 21 and Spring Boot application using Gradle, PostgreSQL, Docker Compose, AWS Cognito, and Swagger UI.
+- **[E-Commerce Store — Full-Stack Application](https://github.com/Maksim-Mirkin/ECommerceStore-backend)** — A full-stack e-commerce application with a Java 21, Spring Boot, MySQL, and Spring Security backend and a **[React and TypeScript frontend](https://github.com/Maksim-Mirkin/ECommerceStore-Frontend)**. Includes authentication, a shopping cart, product management, order processing, and administration functionality.
+- **[MoveoHA — Backend Application](https://github.com/Maksim-Mirkin/MoveoHA)** — A Java 21 and Spring Boot backend using PostgreSQL and AWS Cognito. Implements REST APIs, transaction management, DTO mapping, and validation, with JUnit and Mockito unit and controller tests, Docker Compose, and OpenAPI documentation.
+- **[Rick and Morty — Android Application](https://github.com/Maksim-Mirkin/RickAndMorty)** — An Android application built with Kotlin, Jetpack Compose, and MVVM. Integrates an external API through Retrofit and uses Room (SQLite), Hilt, and Kotlin Coroutines for local persistence and asynchronous data handling.
+- **[Shir VaPerah — Web Application](https://github.com/Maksim-Mirkin/shirvaperah-web)** — A published Hebrew RTL website built with React, TypeScript, Vite, and Tailwind CSS.
